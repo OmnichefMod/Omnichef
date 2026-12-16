@@ -1,0 +1,48 @@
+name: Feature suggestion
+description: Share a gameplay idea, quality-of-life improvement or balance suggestion.
+title: "[Suggestion]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Omnichef is still evolving. We welcome ideas, but a suggestion is not a promise of implementation.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Suggestion type
+      options:
+        - New feature
+        - Quality of life
+        - Gameplay or balance
+        - Visuals or interface
+        - Accessibility
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your suggestion
+      description: What would you like to see in Omnichef?
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why would this improve the experience?
+      description: Explain the problem it solves or the gameplay it adds.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples, alternatives or mockups
+      description: Optional. Share ideas for how it could work.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing suggestions for a similar idea.
+          required: true
