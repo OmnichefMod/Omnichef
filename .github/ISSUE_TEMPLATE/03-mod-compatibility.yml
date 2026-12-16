@@ -1,0 +1,98 @@
+name: Mod compatibility
+description: Report an issue involving another mod, datapack or modpack.
+title: "[Compatibility]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Compatibility reports help us improve Omnichef in modded environments. Please include exact versions and a minimal reproduction if available.
+  - type: input
+    id: omnichef
+    attributes:
+      label: Omnichef version
+    validations:
+      required: true
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft version
+      placeholder: "1.21.1"
+    validations:
+      required: true
+  - type: input
+    id: loader
+    attributes:
+      label: NeoForge version
+    validations:
+      required: true
+  - type: input
+    id: affected
+    attributes:
+      label: Affected mod, datapack or modpack and version
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Singleplayer
+        - LAN
+        - Dedicated server
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Compatibility area
+      options:
+        - Food detection, ingredients or recipes
+        - Food tiers, EXP or balance
+        - Crafting or item behaviour
+        - GUI or rendering
+        - Startup or crash
+        - Performance
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happens and what should happen?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: dropdown
+    id: minimal
+    attributes:
+      label: Does it occur with only Omnichef and the affected mod (plus required dependencies)?
+      options:
+        - Yes
+        - No
+        - Not tested
+        - Not applicable
+    validations:
+      required: true
+  - type: textarea
+    id: item
+    attributes:
+      label: Affected items or recipes
+      description: If applicable, provide registry IDs (modid:item_name), recipes, tags or screenshots.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Mod list, logs and other evidence
+      description: Provide a modpack link or mod list if possible. Include relevant crash reports or latest.log and remove sensitive information.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for a matching report.
+          required: true
