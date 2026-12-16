@@ -1,0 +1,112 @@
+name: Bug report
+description: Report a bug, crash or unexpected behaviour in Omnichef.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Omnichef! Please search existing issues first and report one problem at a time.
+        Do not include passwords, tokens, private server addresses or other personal information.
+  - type: input
+    id: mod-version
+    attributes:
+      label: Omnichef version
+      description: Enter the exact version from the Mods screen or JAR filename.
+      placeholder: "e.g. 0.6.0-alpha.1"
+    validations:
+      required: true
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+      placeholder: "1.21.1"
+    validations:
+      required: true
+  - type: input
+    id: loader-version
+    attributes:
+      label: NeoForge version
+      placeholder: "Enter the exact version"
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Singleplayer
+        - LAN
+        - Dedicated server
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected feature
+      options:
+        - Startup or crash
+        - Restaurant setup or infrastructure
+        - Opening, closing or daily cycle
+        - Customers, queue or seating
+        - Orders or Preparation Station
+        - Menu, food or recipe discovery
+        - Chef's Diary, GUI or overlay
+        - Reputation, levels or critics
+        - Coins or rewards
+        - Saving or loading
+        - Performance
+        - Other or unknown
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Describe the problem and its impact.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Once
+        - Unknown
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods or modpack
+      description: Include names and versions, or state that Omnichef is the only mod. For issues specifically caused by another mod, consider the Mod compatibility form.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs, crash reports, screenshots or video
+      description: Attach relevant files or paste a link. For crashes, please include the crash report and relevant latest.log where possible. Remove sensitive information.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for a matching report.
+          required: true
